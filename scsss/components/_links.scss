@@ -1,0 +1,13 @@
+.link {
+  text-decoration: none;
+  color: var(--primary-dark);
+  cursor: pointer;
+  font-size: 18px;
+  min-width: 150px;
+
+  transition: 0.3s;
+
+  &:hover {
+    color: var(--primary-brand);
+  }
+}

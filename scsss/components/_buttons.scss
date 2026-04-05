@@ -1,0 +1,38 @@
+.btn {
+  border: none;
+  border-radius: 8px;
+  background-color: var(--primary-brand);
+  color: var(--primary-light);
+  font-size: 18px;
+  cursor: pointer;
+
+  padding: 16px 32px;
+
+  transition: 0.3s;
+
+  &:hover {
+    background-color: var(--secondary-brand);
+    cursor: pointer;
+  }
+}
+
+.slider {
+  &__btn {
+    background-color: var(--secondary-bg-gray);
+    border-radius: 50%;
+    padding: 15px;
+    display: flex;
+
+    border: none;
+
+    transition: 0.3s;
+  }
+
+  &__btn:hover {
+    background-color: var(--primary-brand);
+  }
+
+  &__arrow {
+    fill: var(--primary-light);
+  }
+}

@@ -1,0 +1,15 @@
+@import "./utils/utils";
+@import "./utils/base";
+@import "./utils/fonts";
+@import "./utils/variables";
+@import "./utils/text";
+
+@import "./layouts/header";
+
+@import "./components/links";
+@import "./components/buttons";
+
+@import "./sections/hero-section";
+@import "./sections/about-section";
+@import "./sections/services-section";
+@import "./sections/reviews-section";

@@ -1,0 +1,29 @@
+.header {
+  &__container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  &__menu {
+    display: flex;
+    gap: 48px;
+  }
+
+  &__nav {
+    display: flex;
+  }
+
+  &__buttons {
+    display: flex;
+    gap: 10px;
+  }
+
+  &__busket {
+    fill: var(--primary-brand);
+    border: none;
+    background: transparent;
+
+    cursor: pointer;
+  }
+}

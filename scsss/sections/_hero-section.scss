@@ -1,0 +1,25 @@
+.hero {
+  &__container {
+    background-image: url(../images/hero-bg.png);
+    background-repeat: no-repeat;
+    background-position: top left;
+    padding: 150px 0 60px 0;
+
+    display: flex;
+    justify-content: center;
+    gap: 65px;
+  }
+
+  &__title {
+    font-size: 72px;
+    max-width: 635px;
+  }
+
+  &__text {
+    max-width: 500px;
+  }
+
+  &__img {
+    margin-top: 75px;
+  }
+}

@@ -1,0 +1,15 @@
+.about {
+  &__container {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  &__title {
+    max-width: 428px;
+  }
+
+  &__text {
+    margin: 0;
+  }
+}
