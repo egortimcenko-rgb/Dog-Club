@@ -26,10 +26,10 @@
     border: none;
 
     transition: 0.3s;
-  }
 
-  &__btn:hover {
-    background-color: var(--primary-brand);
+    &:hover {
+      background-color: var(--primary-brand);
+    }
   }
 
   &__arrow {

@@ -239,33 +239,81 @@
       </section>
       <section class="contacts" id="contacts">
         <div class="container">
-          <h2>Our experts will take care of your friend</h2>
-          <p>Fill out the form so we can contact you!</p>
-          <form>
-            <div class="form-item">
-              <label class="hidden" for="contacts-user-name">Your name</label>
-              <input
-                name="user-name"
-                id="contacts-user-name"
-                required
-                type="text"
-              />
-            </div>
-            <div class="form-item">
-              <label class="hidden" for="contacts-pet-name">Pet name</label>
-              <input name="pet-name" id="contacts-pet-name" type="text" />
-            </div>
-            <div class="form-item">
-              <label class="hidden" for="contacts-user-number"
-                >Your phone number</label
-              >
-              <input name="user-number" id="contacts-user-number" type="text" />
-            </div>
-            <div class="form-item">
-              <label class="hidden" for="contacts-user-email">Your email</label>
-              <input name="user-email" id="contacts-user-email" type="email" />
-            </div>
-          </form>
+          <img
+            src="./images/contact-bg.png"
+            alt="contact-bg"
+            class="contacts__bg"
+          />
+          <h2 class="section-title centered contacts__title">
+            Our experts will take care of your friend
+          </h2>
+
+          <p class="contacts__text centered">
+            Fill out the form so we can contact you!
+          </p>
+          <div class="contacts__container">
+            <form class="form">
+              <div class="form__item">
+                <label class="hidden" for="contacts-user-name">Your name</label>
+                <input
+                  class="form__input"
+                  name="user-name"
+                  id="contacts-user-name"
+                  required
+                  type="text"
+                  placeholder="Your name"
+                />
+              </div>
+              <div class="form__item">
+                <label class="hidden" for="contacts-pet-name">Pet name</label>
+                <input
+                  class="form__input"
+                  name="pet-name"
+                  required
+                  id="contacts-pet-name"
+                  type="text"
+                  placeholder="Pet name"
+                />
+              </div>
+              <div class="form__item">
+                <label class="hidden" for="contacts-user-number"
+                  >Your phone number</label
+                >
+                <input
+                  class="form__input"
+                  name="user-number"
+                  required
+                  id="contacts-user-number"
+                  type="text"
+                  placeholder="Your phone"
+                />
+              </div>
+              <div class="form__item">
+                <label class="hidden" for="contacts-user-email"
+                  >Your email</label
+                >
+                <input
+                  class="form__input"
+                  name="user-email"
+                  required
+                  id="contacts-user-email"
+                  type="email"
+                  placeholder="Your email"
+                />
+              </div>
+              <button type="submit" class="btn form__btn">Contact us</button>
+              <label for="checkbox" class="form__privacy">
+                <input
+                  type="checkbox"
+                  id="checkbox"
+                  required
+                  class="form__checkbox hidden"
+                />
+                <span class="form__custom-checkbox"> </span>
+                I agree to the privacy policy
+              </label>
+            </form>
+          </div>
         </div>
       </section>
     </main>
