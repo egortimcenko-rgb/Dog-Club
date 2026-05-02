@@ -317,6 +317,80 @@
         </div>
       </section>
     </main>
-    <footer class="footer"></footer>
+    <footer class="footer">
+      <div class="container">
+        <ul class="footer__list">
+          <li class="footer__item">
+            <img src="./images/logo.svg" alt="logotype" />
+            <div class="footer__socials">
+              <svg class="footer__icon" width="30" height="30">
+                <use href="./images/icons.svg#insta-icon"></use>
+              </svg>
+              <svg class="footer__icon" width="30" height="30">
+                <use href="./images/icons.svg#facebook-icon"></use>
+              </svg>
+            </div>
+          </li>
+          <li class="footer__item">
+            <nav class="footer__nav">
+              <ul class="footer__menu">
+                <li>
+                  <a class="link" href="#about">Less talk</a>
+                </li>
+                <li>
+                  <a class="link" href="#services">Services category</a>
+                </li>
+                <li>
+                  <a class="link" href="#reviews">Happy customer</a>
+                </li>
+                <li>
+                  <a class="link" href="#contacts">Contact</a>
+                </li>
+              </ul>
+            </nav>
+          </li>
+          <li class="footer__item">
+            <form class="footer__form">
+              <div class="form__item">
+                <label class="hidden" for="contacts-user-email"
+                  >Your email</label
+                >
+                <input
+                  class="form__input"
+                  name="user-email"
+                  required
+                  id="contacts-user-email"
+                  type="email"
+                  placeholder="Your email"
+                />
+              </div>
+              <div class="form__item">
+                <label class="hidden" for="contacts-user-email"
+                  >Your email</label
+                >
+                <input
+                  class="form__input"
+                  name="user-sms"
+                  id="contacts-user-sms"
+                  type="text"
+                  placeholder="Your message"
+                />
+              </div>
+              <button type="submit" class="btn footer__btn">Contact us</button>
+              <label for="footer-checkbox" class="form__privacy">
+                <input
+                  type="checkbox"
+                  id="footer-checkbox"
+                  required
+                  class="form__checkbox hidden"
+                />
+                <span class="form__custom-checkbox"> </span>
+                I agree to the privacy policy
+              </label>
+            </form>
+          </li>
+        </ul>
+      </div>
+    </footer>
   </body>
 </html>
